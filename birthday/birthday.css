@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Playfair Display', serif;
+}
+
+body {
+  background: black;
+  color: #eee;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #3a0a5e, black);
+  z-index: -1;
+}
+
+.center {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.center input {
+  margin-top: 15px;
+  padding: 12px;
+  width: 260px;
+  background: black;
+  border: 1px solid purple;
+  color: white;
+}
+
+.center button {
+  margin-top: 15px;
+  padding: 10px 35px;
+  background: linear-gradient(135deg, purple, crimson);
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.hidden { display: none; }
+
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #d9b3ff;
+}
+
+.form {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  background: black;
+  border: 1px solid purple;
+  color: white;
+}
+
+.form button {
+  margin-top: 15px;
+  padding: 12px 40px;
+  background: linear-gradient(135deg, purple, crimson);
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.wall {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.06);
+  border-left: 4px solid purple;
+  padding: 20px;
+  margin: 25px 0;
+  animation: fade 1s ease forwards;
+}
+
+.card img {
+  max-width: 160px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
